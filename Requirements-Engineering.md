@@ -33,6 +33,21 @@ Each cycle will consist of in order:
 Initial and ongoing changes during Requirements Engineering will be logged in:
 - Manage Changing requirements
 
+```mermaid
+flowchart TD
+    S(Start) --> | New System | AP(Analyze Problem)
+    S(Start) --> | Existing System | SN(Stakeholder Requirements)
+    AP(Analyze Problem) --> | Understands | SN(Stakeholder Requirements)
+    SN(Stakeholder Requirements) --> P(Problem)
+    P(Problem) --> HE{{Does the output has any inconsistencies?}}
+    HE{{Does the output has any inconsistencies?}} --> | Yes | AP(Analyze Problem)
+    HE{{Does the output has any inconsistencies?}} --> | No | DS(Define System)
+    DS(Define System) --> MSS(Manage Scope of System)
+    MSS(Manage Scope of System) --> CdW{{Can do all the work?}}
+    CdW{{Can do all the work?}} --> | Yes | RS(Refine System definition)
+    CdW{{Can do all the work?}} --> | No | SN(Stakeholder Requirements)
+```
+
 ---
 
 ### Analyze problems with team
@@ -53,6 +68,16 @@ Output:
 - Glossary
 - Use-Cases
 - Vision
+
+__Graph:__
+```mermaid
+flowchart LR
+    subgraph SA_Workflow [System Analyst]
+    G(Glossary) --> | Creates | IU(Create Initial Use-Cases)
+    IU(Initial Use-Cases) --> | Connects Actors with Initial Use-Cases | A+IU(Complete Initial Use-Cases)
+    G(Glossary) --> | Develops | V(Initial Vision)
+    end
+```
 
 ---
 
