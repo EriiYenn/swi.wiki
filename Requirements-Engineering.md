@@ -67,7 +67,9 @@ Workflow:
 Output:
 - Glossary
 - Use-Cases
-- [Vision](https://github.com/EriiYenn/swi/wiki/vision-template.docx)
+- [Vision](https://github.com/EriiYenn/swi/blob/main/vision-template.docx)
+
+*Example vision can be found [here](https://github.com/EriiYenn/swi/blob/main/vision-template-example.docx)*
 
 __Graph:__
 ```mermaid
@@ -77,7 +79,7 @@ flowchart LR
     IU(Initial Use-Cases) --> | Connects Actors with Initial Use-Cases | A+IU(Complete Initial Use-Cases)
     G(Glossary) --> | Develops | V(Initial Vision)
     
-    click V "https://github.com/EriiYenn/swi/wiki/vision-template.docx"
+    click V "https://github.com/EriiYenn/swi/blob/main/vision-template.docx"
     end
 ```
 
@@ -100,7 +102,7 @@ Workflow:
 Output:
 - Glossary
 - Stakeholder Requests
-- [Vision](https://github.com/EriiYenn/swi/wiki/vision-template.docx)
+- [Vision](https://github.com/EriiYenn/swi/blob/main/vision-template.docx)
 - Use-Cases
 - Additional Specification
 
@@ -135,7 +137,7 @@ After Stakeholder & Developer Vision and Requests are decided on, these requirem
 
 Output:
 - Glossary
-- [Vision](https://github.com/EriiYenn/swi/wiki/vision-template.docx)
+- [Vision](https://github.com/EriiYenn/swi/blob/main/vision-template.docx)
 - Use-Cases
 - Additional specification
 
