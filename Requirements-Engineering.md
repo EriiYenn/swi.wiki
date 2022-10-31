@@ -141,6 +141,18 @@ Output:
 - Use-Cases
 - Additional specification
 
+__Graph:__
+```mermaid
+flowchart LR
+    subgraph SA_Workflow [System Analyst]
+    V(Developed Vision) --> | Writes down | G(Glossary)
+    V(Developed Vision) --> | Connects Actors with System Use-Cases | A+SU(System Use-Cases)
+    A+SU(System Use-Cases) --> | Extends | AD(Additional Specification)
+    
+    click V "https://github.com/EriiYenn/swi/wiki/vision-template.docx"
+    end
+```
+
 ---
 
 ### Manage Scope of System
