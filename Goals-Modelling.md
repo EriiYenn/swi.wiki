@@ -40,6 +40,57 @@ flowchart TD
 *Example can be found [here](https://www.researchgate.net/figure/An-example-of-a-Strategic-Rationale-model-showing-the-meaning-of-the-various-dependencies_fig2_261302308)*
 
 ## KAOS modelling
+This modelling describes basic meeting with a stakeholder
 
+```mermaid
+flowchart BT
+  subgraph L [Legend]
+  LA{{Agent}}
+  LG[/Goal/]
+  end
+
+  subgraph G [Goal Model]
+  GT{{Technician}} --- r1(( ))
+  r1(( )) --> GCS[/Achieve - Contact stakeholder about meeting/]
+  GCS[/Achieve - Contact stakeholder about meeting/] --- a1(( ))
+  a1(( )) --> GSI[/Achieve - Stakeholder Informed/]
+  GSI[/Achieve - Stakeholder Informed/] --- a2(( ))
+  a2(( )) --> GPP[/Achieve - Prepare meeting place/]
+  GPP[/Achieve - Prepare meeting place/] --- a3(( ))
+  a3(( )) --> GM[/Achieve - Meeting Conducted/]
+
+  GT{{Technician}} --- r2(( ))
+  r2(( )) --> GR[/Achieve - Create first Requirements/]
+  GM[/Achieve - Meeting Conducted/] --- a4(( ))
+  GR[/Achieve - Create first Requirements/] --- a4(( ))
+  a4(( )) --> GD[/Achieve - Discuss changes/]
+  end
+```
+
+*Legend for KAOS modelling can be found [here](https://www.researchgate.net/publication/220946544/figure/fig3/AS:305671565266961@1449889188821/Basic-constructs-of-the-KAOS-framework-for-modelling-goals-and-assigning-agents.png)*
 
 ## AND/OR Tree modelling
+This modelling shows simple structure of requirements for solar panel installation
+
+```mermaid
+%%{ init : { "flowchart" : { "curve" : "stepAfter" }}}%%
+flowchart TD
+  p1(( ))
+  p2(( ))
+  p3(( ))
+
+  SPS(Solar Panel System) --- | OR | p1
+  SPS(Solar Panel System) --- | AND | p2
+
+  p1 --- B(Batteries)
+  p1 --- CG(Connection to Grid)
+
+  p2 --- SPG(Solar Panels Grid)
+  p2 --- TR(Technical Revision)
+
+  SPG(Solar Panels Grid) --- | AND | p3
+
+  p3 --- SP(Solar Panel)
+  p3 --- SPC(Solar Panel Case)
+  p3 --- CS(Consecutive Sunlight)
+```
