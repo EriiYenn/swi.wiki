@@ -1,33 +1,33 @@
 # Requirements Engineering
 
-In this page is explained detailed process of creating **Requirements** from stakeholder meeting. This process is VERY first sketch of the system.
+This page explains the detailed process of creating **Requirements** from the stakeholder meetings. This process is a VERY first sketch of the system.
 
 > The requirements work products are then developed to fully describe the system - **what** the system will do - in an effort that views all stakeholders, including customers and potential users, as important sources of information (in addition to system requirements).
 
 Purpose of Requirements Engineering is:
-- To establish and maintain agreement with the customers and other stakeholders on what the system should do.
+- To establish and maintain agreements with the customers and other stakeholders on what the system should do.
 - To provide system developers with a better understanding of the system requirements.
 - To define the boundaries of (delimit) the system.
 - To provide a basis for planning the technical contents of iterations.
-- To provide a basis for estimating cost and time to develop the system.
-- To define a user-interface for the system, focusing on the needs and goals of the users.
+- To provide a basis for estimating the cost and time to develop the system.
+- To define a user interface for the system, focusing on the needs and goals of the users.
 
 ## Roles
 
 Team Role | Information |
 -- | -- |
-Requirements Specifier | Creates and manages creating general requirements from stakeholder description (Use-Cases) |
+Requirements Specifier | Creates and manages to create general requirements from stakeholder description (Use-Cases) |
 Software Architect | Creates and manages software architecture documents based on requirements from Requirements Specifier |
-System Analyst | Analyzes created requirements and documents, Creates glossary and Manages overall Develop Vision |
+System Analyst | Analyzes created requirements and documents, Creates glossary, and Manages overall Develop Vision |
 Technical Reviewer | Reviews requirements |
 
 ## Tasks & Workflow
 
 Each cycle will consist of in order:
-1. Analyze problems with team
+1. Analyze problems with the team
 2. Discuss & understand stakeholder needs
 3. Define System
-4. Manage Scope of System
+4. Manage the Scope of the System
 5. Refine System definition
 
 Initial and ongoing changes during Requirements Engineering will be logged in:
@@ -50,7 +50,7 @@ flowchart TD
 
 ---
 
-### Analyze problems with team
+### Analyze problems with the team
 
 Assigned roles:
 - System Analyst
@@ -58,7 +58,7 @@ Assigned roles:
 Workflow:
 1. Creates a Glossary
 2. Connect Actors with Use-Cases
-3. Develop Vision
+3. Develop a Vision
 
 **Glossary:** consists of commonly-used terms in the project which are consistently used.
 
@@ -128,7 +128,7 @@ Assigned roles:
 - System Analyst
 
 Workflow:
-1. Develop Vision
+1. Develop a Vision
 2. Creates Glossary
 3. Connect Use-Cases with Actors
 4. Creates Additional specifications
@@ -155,7 +155,7 @@ flowchart LR
 
 ---
 
-### Manage Scope of System
+### Manage the Scope of the System
 
 Assigned roles:
 - System Analyst
@@ -191,3 +191,32 @@ Output:
 - Improved Use-Cases
 - Improved Software Requirements
 - Improved Additional specification
+
+---
+
+## Example
+This example presents a view of the overall requirements of a Solar Panel information system.
+
+**Functional Requirements**:
+1. System shall communicate with solar panels through WiFi
+2. System shall communicate with batteries through WiFi
+3. System shall read the battery status and other information
+4. System shall track energy usage
+5. System shall notify the user through SMS or email when there is a problem
+6. System must provide recommendations for better energy usage
+7. System shall have a contact form to submit any feedback
+8. System shall archive energy usage data for the past 3 months and display it on demand
+9. System shall send energy usage statistics to the energy provider
+10. System shall manage to switch between battery and grid on user demand
+
+**Practical (non-functional) Requirements**:
+1. System shall have user authentification
+2. System shall be usable on popular platforms (Windows, Linux, OSX, ...)
+3. System must not be slower to reply than 100ms
+4. System shall be translated into large world languages (English, Spanish, ...) and Czech
+5. System shall be responsive on mobile devices
+6. System shall run on major browsers (Chrome, Firefox, Edge)
+7. System shall have a simple user interface for easy navigation
+8. System shall not be maintained for longer than 2 hours
+9. System shall perform without failure in 97% of use cases during the month
+10. System shall have a date format of "DD.MMM.YY" (e.g. 01 MAY 22)
