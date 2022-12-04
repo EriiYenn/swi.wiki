@@ -6,7 +6,7 @@ This page includes:
 - OCL documentation
 
 ## Use-case modeling
-![Use-case diagram](https://raw.githubusercontent.com/EriiYenn/swi/f110c6fb4e1f88ace9b9b3518efcb2e1fc8f321a/use-case-diagram.svg "System Use-case diagram")
+![Use-case diagram](https://raw.githubusercontent.com/EriiYenn/swi/bb077cc4bfa50a317ddf0d1558bdec002ee84d58/use-case-diagram.svg "System Use-case diagram")
 
 #### UC10
 - `Use case 10`: Use the application
@@ -60,3 +60,22 @@ This page includes:
 
 
 ## Class modeling
+![Class diagram](https://raw.githubusercontent.com/EriiYenn/swi/0550ef2f2baa96a443925d160a43aed6e58554e8/class-diagram.svg "System Class diagram")
+
+*OCL examples:*
+
+The runtime of batteries must be greater than the runtime of solar panels.
+- **context** SolarPanel
+- **inv:** `self.energyOutput.runtimeInSeconds >= self.runtimeInSeconds`
+
+When a problem with a solar panel is raised, it must be turned off.
+- **context** SolarProblem
+- **inv:** `self.problemSolarPanel.active = False`
+
+All freshly installed solar panels must be turned off by default
+- **context** EndUser
+- **init:** `self.SolarPanelGrid->forAll(solarPanel | solarPanel.active = False)`
+
+All energy providers must have a unique email and their identifier
+- **context** EnergyProvider
+- **inv:** `EnergyProvider.allInstances()->(isUnique(email) and isUnique(providerID))`
