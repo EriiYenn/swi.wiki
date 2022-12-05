@@ -1,6 +1,6 @@
 # SWI I Wiki
 
-This is wiki for creating website oriented software in a specialized custom framework derived from RUP.
+This is wiki for creating website oriented software in a specialized custom framework derived from RUP. This example is oriented on creating Solar Panel application to manage the Solar Panel grid.
 
 *More detailed information about the RUP can be found [here](https://swi.cs.vsb.cz/RUPSmall/#core.base_rup/guidances/supportingmaterials/welcome_2BC5187F.html)*
 
