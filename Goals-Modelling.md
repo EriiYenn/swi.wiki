@@ -42,6 +42,8 @@ flowchart TD
 ## KAOS modelling
 This modelling describes basic meeting with a stakeholder
 
+**NEMA TO BYT SEKVENCE** - pouze rozvrh cilu atd.
+
 ```mermaid
 flowchart BT
   subgraph L [Legend]
