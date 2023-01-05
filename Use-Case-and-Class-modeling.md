@@ -3,6 +3,7 @@
 This page includes:
 - Brief Use-case diagram of the system
 - Analytical remarks about Use-cases
+- Use-case reference sheet example
 - OCL documentation
 
 ## Use-case modeling
@@ -58,6 +59,10 @@ This page includes:
 - System saves it to a local device in CSV or PDF format
 - Sending the energy usage data to the energy provider is optional, but recommended
 
+### References
+![Use case References example](https://github.com/EriiYenn/swi/blob/main/SWI%20I%20-%20UC%20References.png "Use case References example")
+- References are presented in a spreadsheet where every change and outcome is noted for further planning.
+- Every row represents one task OR system function to process (initialize, review, complete).
 
 ## Class modeling
 ![Class diagram](https://raw.githubusercontent.com/EriiYenn/swi/0550ef2f2baa96a443925d160a43aed6e58554e8/class-diagram.svg "System Class diagram")
