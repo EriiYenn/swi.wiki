@@ -66,6 +66,12 @@ flowchart BT
   GM[/Achieve - Meeting Conducted/] --- a4(( ))
   GR[/Achieve - Create first Requirements/] --- a4(( ))
   a4(( )) --> GD[/Achieve - Discuss changes/]
+  
+  GPM{{Project Manager}} --- r3(( ))
+  r3(( )) --> GA[/Achieve - Agenda is created/]
+  GA[/Achieve - Agenda is created/] --- a5(( ))
+  a5(( )) --> GMP[/Maintain - Participants list is known/]
+  GMP[/Maintain - Participants list is known/] --- a2(( ))
   end
 ```
 
